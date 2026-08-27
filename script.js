@@ -440,5 +440,5 @@ document.addEventListener('DOMContentLoaded', () => {
   bindUrgencia();
   actualizarResultado(); // render inicial
 
-  console.log('%cEstudioWeb · Script cargado ✦', 'color:#C5A059;font-weight:700;font-size:1rem;');
+  console.log('%cEstudioWeb · Script cargado ✦', 'color:#6E5C87;font-weight:700;font-size:1rem;');
 });
